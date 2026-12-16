@@ -1,0 +1,10 @@
+# Error log - every line that could not be executed
+# Total entries: 8 {EXECUTION=3, SYNTAX=5}
+[EXECUTION] program.dsl line 38 -> DivisionByZeroException: Division by zero (operator '/') | code: LET crash = 10 / divisor
+[EXECUTION] program.dsl line 39 -> UndefinedVariableException: Undefined variable: 'total' | code: PRINT "Total with discount:", total * 0.9
+[SYNTAX] program.dsl line 40 -> SyntaxErrorException: Syntax error at line 40, column 5: Expected a variable name after LET but found '=' | code: LET = 5
+[SYNTAX] program.dsl line 41 -> SyntaxErrorException: Syntax error at line 41, column 25: Expected ')' but found end of line | code: PRINT "Unclosed", (1 + 2
+[EXECUTION] program.dsl line 42 -> MathDomainException: SQRT: cannot take the square root of -9 | code: PRINT SQRT(-9)
+[SYNTAX] program.dsl line 43 -> SyntaxErrorException: Syntax error at line 43, column 7: Unknown function 'undefinedFunction' | code: PRINT undefinedFunction(3)
+[SYNTAX] program.dsl line 44 -> SyntaxErrorException: Syntax error at line 44, column 13: Malformed number '12abc' | code: LET value = 12abc
+[SYNTAX] program.dsl line 45 -> SyntaxErrorException: Syntax error at line 45, column 13: Malformed number '1.2.3' | root cause: NumberFormatException: multiple points | code: LET ratio = 1.2.3
