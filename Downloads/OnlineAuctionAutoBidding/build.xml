@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project name="OnlineAuctionAutoBidding" default="run" basedir=".">
+    <description>Ant project for NetBeans 21; Java 11 or newer.</description>
+    <property file="nbproject/private/private.properties"/>
+    <!-- NetBeans user settings (registered Java platforms): IDE-provided path, macOS, then Linux. -->
+    <property file="${user.properties.file}"/>
+    <property file="${user.home}/Library/Application Support/NetBeans/21/build.properties"/>
+    <property file="${user.home}/.netbeans/21/build.properties"/>
+    <property file="nbproject/project.properties"/>
+    <import file="nbproject/build-impl.xml"/>
+</project>

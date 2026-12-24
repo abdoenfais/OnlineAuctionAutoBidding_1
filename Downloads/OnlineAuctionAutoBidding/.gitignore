@@ -1,0 +1,4 @@
+/build/
+/dist/
+/nbproject/private/cache/
+.DS_Store

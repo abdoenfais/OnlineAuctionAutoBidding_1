@@ -1,0 +1,7 @@
+سجل أخطاء القراءة والتشغيل
+===========================
+2026-12-24T10:46:43 | input.csv — السطر 12 | DataFormatException: نوع السلعة غير معروف: UNKNOWN
+2026-12-24T10:46:43 | input.csv — السطر 13 | DataFormatException: بيانات السلعة غير صالحة: السعر الافتتاحي يجب أن يكون أكبر من صفر. | السبب: IllegalArgumentException: السعر الافتتاحي يجب أن يكون أكبر من صفر.
+2026-12-24T10:46:43 | input.csv — السطر 14 | DataFormatException: قيمة رقمية غير صالحة. | السبب: NumberFormatException: صيغة مبلغ غير صالحة: abc
+2026-12-24T10:46:43 | التشغيل | BidTooLowException: أقل مزايدة مقبولة هي 1560.60
+2026-12-24T10:46:43 | التشغيل | AuctionEndedException: المزاد AUC-1001 مغلق بالفعل.
